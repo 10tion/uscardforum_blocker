@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Uscardforum User Blocker",
+  "version": "1.0",
+  "description": "Block and hide posts from specific users on the forum.",
+  "permissions": [
+    "storage"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["*://*.uscardforum.com/*"],
+      "js": ["content.js"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
